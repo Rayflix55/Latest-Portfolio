@@ -13,7 +13,7 @@
       "year": "2026",
       "createdAt": "2026-11-03T12:48:08Z",
       "stars": 0,
-      "pushedAt": "2026-12-02T09:38:58Z",
+      "pushedAt": "2026-12-03T14:01:04Z",
       "image": "/projects/auto/latest-portfolio",
       "imageWidths": [
         640,
@@ -710,7 +710,7 @@
       "liveLink": "",
       "language": "JavaScript",
       "tech": [],
-      "stars": 28048,
+      "stars": 28046,
       "pushedAt": "2024-03-26T15:58:43Z",
       "image": null,
       "imageWidths": [],
@@ -729,7 +729,7 @@
         "Cpp",
         "Golang"
       ],
-      "stars": 290935,
+      "stars": 291009,
       "pushedAt": "2026-11-30T06:42:34Z",
       "image": null,
       "imageWidths": [],
